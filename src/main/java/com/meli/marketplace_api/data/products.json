@@ -1,0 +1,23 @@
+[
+	{
+		"name": "Smartphone X100",
+		"price": 1299.99,
+		"stock": 25,
+		"sellerId": 1,
+		"categoryId": 1
+	},
+	{
+		"name": "Air Fryer Pro 5L",
+		"price": 199.50,
+		"stock": 40,
+		"sellerId": 2,
+		"categoryId": 2
+	},
+	{
+		"name": "Yoga Mat Premium",
+		"price": 45.00,
+		"stock": 120,
+		"sellerId": 1,
+		"categoryId": 3
+	}
+]

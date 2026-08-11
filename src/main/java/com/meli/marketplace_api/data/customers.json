@@ -1,0 +1,19 @@
+[
+	{
+		"name": "Ana Perez",
+		"email": "ana.perez@client.com",
+		"phoneNumber": "+57-301-200-3001",
+		"shippingAddresses": [
+			"Calle 10 #20-30, Medellin",
+			"Carrera 50 #10-15, Bogota"
+		]
+	},
+	{
+		"name": "Luis Gomez",
+		"email": "luis.gomez@client.com",
+		"phoneNumber": "+57-301-200-3002",
+		"shippingAddresses": [
+			"Av 33 #45-77, Cali"
+		]
+	}
+]
