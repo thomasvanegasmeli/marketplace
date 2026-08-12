@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Electronics",
+    "description": "Dispositivos electronicos y accesorios"
+  },
+  {
+    "name": "Home",
+    "description": "Productos para el hogar"
+  },
+  {
+    "name": "Sports",
+    "description": "Articulos deportivos"
+  }
+]
