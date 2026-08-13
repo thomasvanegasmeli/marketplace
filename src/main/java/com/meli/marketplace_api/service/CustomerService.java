@@ -62,7 +62,7 @@ public class CustomerService {
         customerRepository.delete(customer);
     }
 
-    private Customer getCustomerOrThrow(Long id) {
+    Customer getCustomerOrThrow(Long id) {
         return customerRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Cliente no encontrado con id: " + id));
     }

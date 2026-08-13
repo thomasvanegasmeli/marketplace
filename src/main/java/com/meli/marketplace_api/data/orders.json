@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "customerId": 1,
+    "shippingAddress": "Calle 10 # 20-30",
+    "createdAt": "2026-08-13T10:00:00",
+    "items": [
+      {
+        "productId": 1,
+        "quantity": 2
+      }
+    ],
+    "total": 251.00
+  }
+]
