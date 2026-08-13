@@ -83,7 +83,7 @@ public class ProductService {
         productRepository.delete(product);
     }
 
-    private Product getProductOrThrow(Long id) {
+    Product getProductOrThrow(Long id) {
         return productRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Producto no encontrado con id: " + id));
     }
